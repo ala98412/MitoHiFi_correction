@@ -4,8 +4,6 @@
 #
 # Author: Jui-Hung Tai
 # Version: 1.0.0
-# Contact: ala98412@gmail.com
-#          juihungtai@ntu.edu.tw
 #
 # Description:
 # Post-assembly consensus correction of mitochondrial genomes
