@@ -60,6 +60,20 @@ python3 mitohifi_correction.py
 
 In this case, all results are written to `mitohifi_correction/` in the current working directory. Relative paths are resolved from the current working directory, not the location of the Python script.
 
+
+An example dataset from the azooxanthellate coral *Tubastraea aurea*
+is provided in the `example/` directory to demonstrate the correction
+workflow and allow users to test the script.
+
+To run the example dataset using the default correction thresholds:
+
+```bash
+python3 mitohifi_correction.py -i example
+```
+
+By default, all correction results are written to `mitohifi_correction/`.
+
+
 ### 3. Customize correction thresholds (optional)
 
 ```bash
