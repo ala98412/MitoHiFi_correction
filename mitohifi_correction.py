@@ -192,9 +192,9 @@ def main():
     with (work / 'correction.log').open('w') as log:
         def note(s): print(s, flush=True); print(s, file=log, flush=True)
         try:
-            note(f'Input directory: {input_dir}\nOutput directory: {work}')
+            note(f'\nInput directory: {input_dir}\nOutput directory: {work}\n')
             header,seq=fasta(ref); chrom=header.split()[0]
-            note(f'Reference: {ref}\nBAM: {bam}\nMinimum AF: {a.min_af:.2%}; minimum depth: {a.min_depth}; both strands required')
+            note(f'Reference: {ref}\nBAM: {bam}\nMinimum AF: {a.min_af:.2%}; minimum depth: {a.min_depth}; both strands required\n')
             local=work/'reference.fasta'; write_fasta(local,header,seq)
             def run(cmd,stdout=None):
                 note(' '.join(map(str,cmd))); subprocess.run(cmd,stdout=stdout,stderr=log,check=True)
