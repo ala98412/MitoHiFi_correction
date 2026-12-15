@@ -180,13 +180,18 @@ If you use this tool in your research, please cite the following manuscript:
 
 Wai-Kwan Chu, Jui-Hung Tai, Ting-Yu Huang, Shih-Chin Huang, Hurng-Yi Wang, Ching-Fong Chang. Chromosome-level genome assembly of the azooxanthellate coral *Tubastraea aurea* from a shallow hydrothermal vent field off Kueishan Island. (Manuscript in preparation).
 
+```bibtex
 @unpublished{mitohifi_correction,
-  author = {Chu, Wai-Kwan and Tai, Jui-Hung and
-            Huang, Ting-Yu and Huang, Shih-Chin and
-            Wang, Hurng-Yi and Chang, Ching-Fong},
-  title = {Chromosome-level genome assembly of the
-           azooxanthellate coral {Tubastraea aurea}
-           from a shallow hydrothermal vent field
-           off Kueishan Island},
-  note = {Manuscript in preparation}
+  author = {Chu, Wai-Kwan and
+            Tai, Jui-Hung and
+            Huang, Ting-Yu and
+            Huang, Shih-Chin and
+            Wang, Hurng-Yi and
+            Chang, Ching-Fong},
+  title  = {Chromosome-level genome assembly of the
+            azooxanthellate coral {Tubastraea aurea}
+            from a shallow hydrothermal vent field
+            off Kueishan Island},
+  note   = {Manuscript in preparation}
 }
+```
