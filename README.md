@@ -124,6 +124,48 @@ All positions in the reports refer to the original mitochondrial genome assembly
 
 Reports from previous runs are archived under `mitohifi_correction/previous_runs/`. If a corrected FASTA already exists, it is backed up before successful replacement. Check the exit status and `correction.log` after each run, since an unsuccessful run may leave a corrected FASTA from an earlier run in place.
 
+## Example output
+
+The following example demonstrates the correction of a mitochondrial
+genome assembly of the azooxanthellate coral *Tubastraea aurea*
+using the default parameters.
+
+```text
+=== Correction summary ===
+Positions audited: 19,091
+Minimum allele frequency: 70.00%
+Total corrected candidate errors: 6
+SNP: 0 | Insertion: 4 | Deletion: 2
+
+Position  Type       Original -> Corrected    Support (reads)       AF       F/R
+     478  Deletion   GTC -> G                      1914/2005    95.46%  1325/589
+    3312  Deletion   GT -> G                       2589/2665    97.15%  1785/804
+    5995  Insertion  A -> AT                       3280/3355    97.76%  2254/1026
+    6025  Insertion  G -> GA                       3288/3370    97.57%  2264/1024
+    6733  Insertion  G -> GA                       3398/3536    96.10%  2337/1061
+    7192  Insertion  T -> TC                       2596/3625    71.61%  1773/823
+
+AF = supporting reads / eligible reads; positions refer to the original FASTA.
+
+Original length: 19091 bp
+Corrected length: 19092 bp
+Output: final_mitogenome.corrected.fasta
+```
+
+In this example, six candidate assembly errors were corrected,
+including four insertions and two deletions. The mitochondrial
+genome length increased from 19,091 bp to 19,092 bp after correction.
+
+- **Position:** Coordinate in the original mitochondrial genome assembly (1-based).
+- **Type:** Type of sequence correction (SNP, insertion, or deletion).
+- **Original -> Corrected:** Sequence before and after correction.
+- **Support (reads):** Number of supporting reads relative to eligible reads.
+- **AF:** Allele frequency among eligible reads.
+- **F/R:** Number of supporting reads aligned in the forward and reverse orientations.
+
+The complete execution log is available in
+`mitohifi_correction/correction.log`.
+
 ## Limitations
 
 - The script performs a single round of correction and does not realign reads to the corrected assembly.
